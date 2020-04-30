@@ -1,6 +1,6 @@
 ## SUMÁRIO
-- Dicas Gerais
-- Recomendações 
+- [Dicas Gerais](#dicas-gerais)
+- [Recomendações](#recomendações) 
 	- Pré-processamento
 	- Inicialização de pesos
 	- Treinamento da rede
@@ -9,11 +9,11 @@
 	- Definição da função Loss
 	- Regularização da rede
 	- Padrões estabelecidos na arquitetura de redes CNN
-- Procedimentos recomendados antes de qualquer treinamento do modelo
-- Como fazer busca de bons hiper-parâmetros para a rede
-- Como avaliar o processo de aprendizado durante o treinamento de um modelo
-- Como avaliar a qualidade do modelo ao final do treinamento
-- Como aplicar Transfer Learning corretamente
+- [Procedimentos recomendados antes de qualquer treinamento do modelo](#procedimentos-recomendados-antes-de-qualquer-treinamento-do-modelo)
+- [Como fazer busca de bons hiper-parâmetros para a rede](#como-fazer-busca-de-bons-hiper-parâmetros-para-a-rede)
+- [Como avaliar o processo de aprendizado durante o treinamento de um modelo](#como-avaliar-o-processo-de-aprendizado-durante-o-treinamento-de-um-modelo)
+- [Como avaliar a qualidade do modelo ao final do treinamento](#como-avaliar-a-qualidade-do-modelo-ao-final-do-treinamento)
+- [Como aplicar Transfer Learning corretamente](#como-aplicar-transfer-learning-corretamente)
 	- Como escolher a forma do Transfer Learning?
 
 ## Dicas Gerais
